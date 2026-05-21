@@ -60,32 +60,32 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "c1",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E2F2k7DN5tVJsIzrE08O9xU5Yq/uploaded-1779369715498-datf2omk.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E2F2k7DN5tVJsIzrE08O9xU5Yq/uploaded-1779369715498-datf2omk.jpg?_wi=1",
           imageAlt: "Customer smiling with MTN data plan",
         },
         {
           id: "c2",
-          imageSrc: "http://img.b2bpic.net/free-photo/delivery-african-american-man-yellow-polo-shirt-cap-looking-screen-his-mobilephone-pointig-finger-up-smiling-standing-blue_141793-18780.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delivery-african-american-man-yellow-polo-shirt-cap-looking-screen-his-mobilephone-pointig-finger-up-smiling-standing-blue_141793-18780.jpg?_wi=1",
           imageAlt: "Data service user",
         },
         {
           id: "c3",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-businessman_1098-15114.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-businessman_1098-15114.jpg?_wi=1",
           imageAlt: "Mobile connectivity",
         },
         {
           id: "c4",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-curly-sitting-bicycle-using-smartphone_171337-12054.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-curly-sitting-bicycle-using-smartphone_171337-12054.jpg?_wi=1",
           imageAlt: "Fast internet",
         },
         {
           id: "c5",
-          imageSrc: "http://img.b2bpic.net/free-photo/studio-portrait-handsome-senior-man-using-tablet-with-headphones-dark-background_613910-10338.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/studio-portrait-handsome-senior-man-using-tablet-with-headphones-dark-background_613910-10338.jpg?_wi=1",
           imageAlt: "Secure transactions",
         },
         {
           id: "c6",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-man-working-tablet_23-2148594483.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiley-man-working-tablet_23-2148594483.jpg?_wi=1",
           imageAlt: "Reliable MTN service",
         },
       ]}
@@ -175,7 +175,7 @@ export default function LandingPage() {
           title: "20min Delivery",
           subtitle: "Standard Delivery",
           description: "Get your data within 20 minutes.",
-          imageSrc: "http://img.b2bpic.net/free-photo/delivery-african-american-man-yellow-polo-shirt-cap-looking-screen-his-mobilephone-pointig-finger-up-smiling-standing-blue_141793-18780.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delivery-african-american-man-yellow-polo-shirt-cap-looking-screen-his-mobilephone-pointig-finger-up-smiling-standing-blue_141793-18780.jpg?_wi=2",
           imageAlt: "MTN logo telecommunications",
         },
         {
@@ -183,7 +183,7 @@ export default function LandingPage() {
           title: "Safe Transactions",
           description: "Your payments are processed safely.",
           subtitle: "Secure",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E2F2k7DN5tVJsIzrE08O9xU5Yq/uploaded-1779369715498-datf2omk.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E2F2k7DN5tVJsIzrE08O9xU5Yq/uploaded-1779369715498-datf2omk.jpg?_wi=2",
           imageAlt: "MTN logo telecommunications",
         },
         {
@@ -191,7 +191,7 @@ export default function LandingPage() {
           title: "Customer First",
           subtitle: "Friendly Service",
           description: "We are available to serve you.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-businessman_1098-15114.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-businessman_1098-15114.jpg?_wi=2",
           imageAlt: "MTN logo telecommunications",
         },
       ]}
@@ -212,7 +212,7 @@ export default function LandingPage() {
           handle: "@sarah",
           testimonial: "Excellent service, fast delivery every time!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-businessman_1098-15114.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-businessman_1098-15114.jpg?_wi=3",
         },
         {
           id: "2",
@@ -220,7 +220,7 @@ export default function LandingPage() {
           handle: "@john",
           testimonial: "Most affordable data plans I've found.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-curly-sitting-bicycle-using-smartphone_171337-12054.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-curly-sitting-bicycle-using-smartphone_171337-12054.jpg?_wi=2",
         },
         {
           id: "3",
@@ -228,7 +228,7 @@ export default function LandingPage() {
           handle: "@kofi",
           testimonial: "Reliable connection for my work.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/studio-portrait-handsome-senior-man-using-tablet-with-headphones-dark-background_613910-10338.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/studio-portrait-handsome-senior-man-using-tablet-with-headphones-dark-background_613910-10338.jpg?_wi=2",
         },
         {
           id: "4",
@@ -236,7 +236,7 @@ export default function LandingPage() {
           handle: "@esi",
           testimonial: "Very friendly and efficient support.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-man-working-tablet_23-2148594483.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiley-man-working-tablet_23-2148594483.jpg?_wi=2",
         },
         {
           id: "5",
